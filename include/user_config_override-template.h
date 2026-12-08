@@ -78,6 +78,7 @@
 // #define HASP_LANGUAGE pt_PT                       // Portuguese
 // #define HASP_LANGUAGE ro_RO                       // Romanian
 // #define HASP_LANGUAGE de_DE                       // German
+// #define HASP_LANGUAGE tr_TR                       // Turkish (openHASP-TR)
 
 /***************************************************
  *        Web interface coloring
