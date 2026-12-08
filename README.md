@@ -1,3 +1,5 @@
+> **Türkçe:** [README.tr.md](README.tr.md). This is a fork of [HASwitchPlate/openHASP](https://github.com/HASwitchPlate/openHASP) that adds a Turkish interface language (`src/lang/tr_TR.h`, selected with `-D HASP_LANGUAGE=tr_TR`), a Turkish build workflow and Turkish documentation. The firmware itself is unchanged; without the flag it builds in English as upstream does.
+
 # openHASP firmware
 
 [![GitHub Workflow Status]( https://img.shields.io/github/actions/workflow/status/HASwitchPlate/openHASP/build.yaml?branch=master&label=build%20status&logo=github&logoColor=%23dddddd)](https://github.com/HASwitchPlate/openHASP/actions)
